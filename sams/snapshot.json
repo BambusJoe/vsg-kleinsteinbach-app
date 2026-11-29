@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-11-28T22:39:34.022Z",
+ "generatedAt": "2026-11-29T13:41:29.222Z",
  "club": "VSG Kleinsteinbach",
  "teams": {
   "d1": {
@@ -9,18 +9,18 @@
    "league": "Regionalliga Süd Frauen",
    "j": false,
    "short": "Damen 1",
-   "pos": 10,
+   "pos": 7,
    "stats": [
     [
-     "10.",
+     "7.",
      "Platz"
     ],
     [
-     "3–4",
+     "3–5",
      "Bilanz"
     ],
     [
-     "12:18",
+     "14:21",
      "Sätze"
     ]
    ],
@@ -44,9 +44,9 @@
     {
      "p": 3,
      "t": "Heidelberger TV II",
-     "sp": 7,
-     "pk": 12,
-     "sr": "14:11",
+     "sp": 8,
+     "pk": 14,
+     "sr": "17:13",
      "own": false
     },
     {
@@ -75,6 +75,14 @@
     },
     {
      "p": 7,
+     "t": "VSG Kleinsteinbach",
+     "sp": 8,
+     "pk": 7,
+     "sr": "14:21",
+     "own": true
+    },
+    {
+     "p": 8,
      "t": "DJK Schwäbisch Gmünd",
      "sp": 8,
      "pk": 7,
@@ -82,7 +90,7 @@
      "own": false
     },
     {
-     "p": 8,
+     "p": 9,
      "t": "SV Fellbach",
      "sp": 7,
      "pk": 7,
@@ -90,20 +98,12 @@
      "own": false
     },
     {
-     "p": 9,
+     "p": 10,
      "t": "USC Konstanz",
      "sp": 7,
      "pk": 7,
      "sr": "9:15",
      "own": false
-    },
-    {
-     "p": 10,
-     "t": "VSG Kleinsteinbach",
-     "sp": 7,
-     "pk": 6,
-     "sr": "12:18",
-     "own": true
     }
    ],
    "games": [
@@ -176,8 +176,8 @@
      "iso": "2026-11-29",
      "h": true,
      "o": "Heidelberger TV II",
-     "t": "12:00",
-     "sub": "Regionalliga Süd Frauen · Heim · Pfinztal, Ortsteil Kleinsteinbach"
+     "r": "2:3",
+     "s": "16:25 · 22:25 · 25:21 · 25:23 · 8:15"
     },
     {
      "d": "13.12.",
@@ -434,8 +434,8 @@
       {
        "h": "VSG Kleinsteinbach",
        "a": "Heidelberger TV II",
-       "r": null,
-       "t": "12:00",
+       "r": "2:3",
+       "t": null,
        "own": true,
        "dd": "So 29.11."
       }
