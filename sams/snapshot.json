@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-11-29T13:41:29.222Z",
+ "generatedAt": "2026-11-29T16:40:22.911Z",
  "club": "VSG Kleinsteinbach",
  "teams": {
   "d1": {
@@ -36,9 +36,9 @@
     {
      "p": 2,
      "t": "TV Rottenburg",
-     "sp": 7,
-     "pk": 18,
-     "sr": "19:7",
+     "sp": 8,
+     "pk": 21,
+     "sr": "22:7",
      "own": false
     },
     {
@@ -91,18 +91,18 @@
     },
     {
      "p": 9,
-     "t": "SV Fellbach",
-     "sp": 7,
-     "pk": 7,
-     "sr": "11:18",
-     "own": false
-    },
-    {
-     "p": 10,
      "t": "USC Konstanz",
      "sp": 7,
      "pk": 7,
      "sr": "9:15",
+     "own": false
+    },
+    {
+     "p": 10,
+     "t": "SV Fellbach",
+     "sp": 8,
+     "pk": 7,
+     "sr": "11:21",
      "own": false
     }
    ],
@@ -597,8 +597,8 @@
       {
        "h": "TV Rottenburg",
        "a": "SV Fellbach",
-       "r": null,
-       "t": "15:00",
+       "r": "3:0",
+       "t": null,
        "own": false,
        "dd": "So 29.11."
       },
