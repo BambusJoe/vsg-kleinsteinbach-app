@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-11-29T16:40:22.911Z",
+ "generatedAt": "2026-11-29T22:57:54.271Z",
  "club": "VSG Kleinsteinbach",
  "teams": {
   "d1": {
@@ -2889,25 +2889,25 @@
     {
      "p": 2,
      "t": "FT 1844 Freiburg 3",
-     "sp": 8,
+     "sp": 9,
      "pk": 18,
-     "sr": "20:11",
+     "sr": "20:14",
      "own": false
     },
     {
      "p": 3,
-     "t": "VSG Ettlingen/Rüppurr",
+     "t": "VfR Merzhausen 1",
      "sp": 8,
-     "pk": 15,
-     "sr": "20:13",
+     "pk": 17,
+     "sr": "19:9",
      "own": false
     },
     {
      "p": 4,
-     "t": "VfR Merzhausen 1",
-     "sp": 7,
-     "pk": 14,
-     "sr": "16:9",
+     "t": "VSG Ettlingen/Rüppurr",
+     "sp": 8,
+     "pk": 15,
+     "sr": "20:13",
      "own": false
     },
     {
@@ -3458,8 +3458,8 @@
       {
        "h": "FT 1844 Freiburg 3",
        "a": "VfR Merzhausen 1",
-       "r": null,
-       "t": "17:00",
+       "r": "0:3",
+       "t": null,
        "own": false,
        "dd": "So 29.11."
       }
