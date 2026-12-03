@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-01T22:59:33.523Z",
+ "generatedAt": "2026-12-03T04:10:21.109Z",
  "club": "VSG Kleinsteinbach",
  "teams": {
   "d1": {
@@ -4969,7 +4969,7 @@
      "iso": "2026-12-05",
      "h": false,
      "o": "VC Mönsheim",
-     "t": "16:00",
+     "t": "13:00",
      "sub": "Bezirksklasse Männer 3 · Auswärts · Mönsheim"
     },
     {
@@ -5267,17 +5267,17 @@
       },
       {
        "h": "VC Mönsheim",
-       "a": "TV Flehingen 2",
+       "a": "VSG Kleinsteinbach 3",
        "r": null,
-       "t": "16:00",
-       "own": false
+       "t": "13:00",
+       "own": true
       },
       {
        "h": "VC Mönsheim",
-       "a": "VSG Kleinsteinbach 3",
+       "a": "TV Flehingen 2",
        "r": null,
-       "t": "16:00",
-       "own": true
+       "t": "13:00",
+       "own": false
       }
      ]
     },
