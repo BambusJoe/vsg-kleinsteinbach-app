@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-03T04:10:21.109Z",
+ "generatedAt": "2026-12-05T13:39:11.072Z",
  "club": "VSG Kleinsteinbach",
  "teams": {
   "d1": {
@@ -4845,18 +4845,18 @@
    "table": [
     {
      "p": 1,
-     "t": "VSG Ubstadt/Forst 3",
+     "t": "TSG Blankenloch 4",
      "sp": 6,
-     "pk": 15,
-     "sr": "16:7",
+     "pk": 17,
+     "sr": "18:4",
      "own": false
     },
     {
      "p": 2,
-     "t": "TSG Blankenloch 4",
-     "sp": 5,
-     "pk": 14,
-     "sr": "15:4",
+     "t": "VSG Ubstadt/Forst 3",
+     "sp": 6,
+     "pk": 15,
+     "sr": "16:7",
      "own": false
     },
     {
@@ -4878,9 +4878,9 @@
     {
      "p": 5,
      "t": "SV Langensteinbach",
-     "sp": 6,
+     "sp": 7,
      "pk": 6,
-     "sr": "10:15",
+     "sr": "10:18",
      "own": false
     },
     {
@@ -5254,8 +5254,8 @@
       {
        "h": "TSG Blankenloch 4",
        "a": "SV Langensteinbach",
-       "r": null,
-       "t": "13:00",
+       "r": "3:0",
+       "t": null,
        "own": false
       },
       {
