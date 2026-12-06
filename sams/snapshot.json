@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-05T22:54:21.770Z",
+ "generatedAt": "2026-12-06T13:50:45.468Z",
  "club": "VSG Kleinsteinbach",
  "teams": {
   "d1": {
@@ -2073,9 +2073,9 @@
     {
      "p": 1,
      "t": "VSG Hochstetten-Liedolsheim 2",
-     "sp": 7,
-     "pk": 21,
-     "sr": "21:0",
+     "sp": 8,
+     "pk": 24,
+     "sr": "24:0",
      "own": false
     },
     {
@@ -2105,13 +2105,21 @@
     {
      "p": 5,
      "t": "BADEN VOLLEYS SSC Karlsruhe 3",
-     "sp": 5,
+     "sp": 6,
      "pk": 8,
-     "sr": "10:10",
+     "sr": "11:13",
      "own": false
     },
     {
      "p": 6,
+     "t": "TV Bretten 4",
+     "sp": 8,
+     "pk": 7,
+     "sr": "10:20",
+     "own": false
+    },
+    {
+     "p": 7,
      "t": "NVV-Kader weiblich",
      "sp": 5,
      "pk": 7,
@@ -2119,7 +2127,7 @@
      "own": false
     },
     {
-     "p": 7,
+     "p": 8,
      "t": "SV KA-Beiertheim 7",
      "sp": 8,
      "pk": 5,
@@ -2127,19 +2135,11 @@
      "own": false
     },
     {
-     "p": 8,
+     "p": 9,
      "t": "VSG Ettlingen/Rüppurr 5",
      "sp": 8,
      "pk": 5,
      "sr": "9:22",
-     "own": false
-    },
-    {
-     "p": 9,
-     "t": "TV Bretten 4",
-     "sp": 6,
-     "pk": 4,
-     "sr": "7:16",
      "own": false
     }
    ],
@@ -2516,15 +2516,15 @@
       {
        "h": "TV Bretten 4",
        "a": "BADEN VOLLEYS SSC Karlsruhe 3",
-       "r": null,
-       "t": "10:00",
+       "r": "3:1",
+       "t": null,
        "own": false
       },
       {
        "h": "TV Bretten 4",
        "a": "VSG Ho-Li",
-       "r": null,
-       "t": "10:00",
+       "r": "0:3",
+       "t": null,
        "own": false
       }
      ]
