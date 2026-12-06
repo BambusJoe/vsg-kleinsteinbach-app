@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-06T16:45:53.386Z",
+ "generatedAt": "2026-12-06T23:01:59.931Z",
  "club": "VSG Kleinsteinbach",
  "teams": {
   "d1": {
@@ -9,10 +9,10 @@
    "league": "Regionalliga Süd Frauen",
    "j": false,
    "short": "Damen 1",
-   "pos": 8,
+   "pos": 9,
    "stats": [
     [
-     "8.",
+     "9.",
      "Platz"
     ],
     [
@@ -67,6 +67,14 @@
     },
     {
      "p": 6,
+     "t": "TG Biberach",
+     "sp": 9,
+     "pk": 10,
+     "sr": "16:22",
+     "own": false
+    },
+    {
+     "p": 7,
      "t": "TSF Ditzingen",
      "sp": 9,
      "pk": 10,
@@ -74,28 +82,20 @@
      "own": false
     },
     {
-     "p": 7,
-     "t": "TG Biberach",
-     "sp": 8,
+     "p": 8,
+     "t": "SV Fellbach",
+     "sp": 9,
      "pk": 9,
-     "sr": "14:19",
+     "sr": "14:23",
      "own": false
     },
     {
-     "p": 8,
+     "p": 9,
      "t": "VSG Kleinsteinbach",
      "sp": 8,
      "pk": 7,
      "sr": "14:21",
      "own": true
-    },
-    {
-     "p": 9,
-     "t": "SV Fellbach",
-     "sp": 8,
-     "pk": 7,
-     "sr": "11:21",
-     "own": false
     },
     {
      "p": 10,
@@ -650,8 +650,8 @@
       {
        "h": "SV Fellbach",
        "a": "TG Biberach",
-       "r": null,
-       "t": "18:00",
+       "r": "3:2",
+       "t": null,
        "own": false
       }
      ]
@@ -2913,9 +2913,9 @@
     {
      "p": 5,
      "t": "TV Kappelrodeck",
-     "sp": 8,
-     "pk": 14,
-     "sr": "17:14",
+     "sp": 9,
+     "pk": 17,
+     "sr": "20:14",
      "own": false
     },
     {
@@ -2953,9 +2953,9 @@
     {
      "p": 10,
      "t": "VSG KiLa",
-     "sp": 7,
+     "sp": 8,
      "pk": 4,
-     "sr": "5:19",
+     "sr": "5:22",
      "own": false
     }
    ],
@@ -3501,8 +3501,8 @@
       {
        "h": "TV Kappelrodeck",
        "a": "VSG KiLa",
-       "r": null,
-       "t": "20:00",
+       "r": "3:0",
+       "t": null,
        "own": false
       }
      ]
