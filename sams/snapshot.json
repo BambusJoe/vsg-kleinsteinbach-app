@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-06T23:01:59.931Z",
+ "generatedAt": "2026-12-07T16:01:19.639Z",
  "club": "VSG Kleinsteinbach",
  "teams": {
   "d1": {
@@ -772,7 +772,7 @@
        "h": "TSF Ditzingen",
        "a": "SV Fellbach",
        "r": null,
-       "t": "15:00",
+       "t": "12:00",
        "own": false,
        "dd": "So 17.01."
       },
