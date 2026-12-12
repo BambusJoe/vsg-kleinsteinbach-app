@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-12T19:58:26.957Z",
+ "generatedAt": "2026-12-12T23:37:19.901Z",
  "club": "VSG Kleinsteinbach",
  "teams": {
   "d1": {
@@ -2890,9 +2890,9 @@
     {
      "p": 2,
      "t": "VfR Merzhausen 1",
-     "sp": 9,
-     "pk": 19,
-     "sr": "22:11",
+     "sp": 10,
+     "pk": 22,
+     "sr": "25:12",
      "own": false
     },
     {
@@ -2954,9 +2954,9 @@
     {
      "p": 10,
      "t": "VSG KiLa",
-     "sp": 8,
+     "sp": 9,
      "pk": 4,
-     "sr": "5:22",
+     "sr": "6:25",
      "own": false
     }
    ],
@@ -3515,8 +3515,8 @@
       {
        "h": "VfR Merzhausen 1",
        "a": "VSG KiLa",
-       "r": null,
-       "t": "19:00",
+       "r": "3:1",
+       "t": null,
        "own": false,
        "dd": "Sa 12.12."
       },
