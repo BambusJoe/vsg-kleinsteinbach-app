@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-13T19:25:07.672Z",
+ "generatedAt": "2026-12-19T18:00:23.932Z",
  "club": "VSG Kleinsteinbach",
  "teams": {
   "d1": {
@@ -2863,10 +2863,10 @@
    "league": "Oberliga Baden Männer",
    "j": false,
    "short": "Herren 1",
-   "pos": 6,
+   "pos": 7,
    "stats": [
     [
-     "6.",
+     "7.",
      "Platz"
     ],
     [
@@ -2921,6 +2921,14 @@
     },
     {
      "p": 6,
+     "t": "SG Sinsheim/Helmstadt",
+     "sp": 10,
+     "pk": 12,
+     "sr": "16:21",
+     "own": false
+    },
+    {
+     "p": 7,
      "t": "VSG Kleinsteinbach",
      "sp": 10,
      "pk": 11,
@@ -2928,19 +2936,11 @@
      "own": true
     },
     {
-     "p": 7,
+     "p": 8,
      "t": "FT 1844 Freiburg 4",
      "sp": 9,
      "pk": 9,
      "sr": "14:21",
-     "own": false
-    },
-    {
-     "p": 8,
-     "t": "SG Sinsheim/Helmstadt",
-     "sp": 9,
-     "pk": 9,
-     "sr": "13:21",
      "own": false
     },
     {
@@ -2954,9 +2954,9 @@
     {
      "p": 10,
      "t": "VSG KiLa",
-     "sp": 9,
+     "sp": 10,
      "pk": 4,
-     "sr": "6:25",
+     "sr": "6:28",
      "own": false
     }
    ],
@@ -3290,8 +3290,8 @@
       {
        "h": "SG Sinsheim/Helmstadt",
        "a": "VSG KiLa",
-       "r": null,
-       "t": "17:00",
+       "r": "3:0",
+       "t": null,
        "own": false,
        "dd": "Sa 19.12."
       }
